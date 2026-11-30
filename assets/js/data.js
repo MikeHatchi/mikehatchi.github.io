@@ -141,14 +141,14 @@ window.TRAVIS_DATA = {
         fr: 'Une IA d\'échecs dont les entrées (les coups) sont chiffrées par chiffrement entièrement homomorphe.'
       },
       result: {
-        en: 'Public repository; Michael\'s earliest work combining deep learning and FHE.',
-        fr: 'Dépôt public ; le premier travail de Michael combinant deep learning et FHE.'
+        en: 'Zama bounty completed, €3,500 prize; Zama forked the repository into its own organization as an archive of the bounty. Michael\'s earliest work combining deep learning and FHE.',
+        fr: 'Bounty Zama relevé, prix de 3 500 € ; Zama a forké le dépôt dans sa propre organisation pour l\'archiver. Le premier travail de Michael combinant deep learning et FHE.'
       },
       lineage: {
         en: 'Source of the "deep learning under FHE" line on the ØMYSTIK roadmap.',
         fr: 'À l\'origine de la ligne « deep learning sous FHE » de la feuille de route d\'ØMYSTIK.'
       },
-      links: [{ label: 'GitHub', url: 'https://github.com/vrona/FHE.Chess' }],
+      links: [{ label: 'GitHub', url: 'https://github.com/vrona/FHE.Chess' }, { label: 'GitHub Zama', url: 'https://github.com/zama-ai/bounty-fhe-chess' }],
       media: [
         { type: 'image', src: 'assets/media/fhe-chess-modes.png', caption: { en: 'The FHE.Chess app and its modes: human vs human, play White or Black against the AI, AI vs AI', fr: 'L\'application FHE.Chess et ses modes : humain contre humain, jouer les Blancs ou les Noirs contre l\'IA, IA contre IA' } }
       ],
