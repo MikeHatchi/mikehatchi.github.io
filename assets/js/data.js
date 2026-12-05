@@ -111,6 +111,8 @@ window.TRAVIS_DATA = {
         fr: 'Son modèle de calcul chiffré et sa gestion de clés à seuil tournent aujourd\'hui dans ØMYSTIK (Mesh B/C), sur un maillage P2P plutôt qu\'une blockchain.'
       },
       links: [
+        { label: 'GitHub front', url: 'https://github.com/vrona/IRM.xyz' },
+        { label: 'GitHub back-end', url: 'https://github.com/vrona/FHEVMINT' },
         { label: 'Lineage', url: 'https://omystik.org/docs/lineage/' }
       ],
       media: [
