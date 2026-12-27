@@ -55,8 +55,8 @@ window.TRAVIS_DATA = {
       pillars: ['ML', 'Distributed', 'Confidential'],
       stack: ['Rust', 'FHE', 'P2P', 'Threshold KMS'],
       pitch: {
-        en: 'A non-profit peer-to-peer mesh where nodes compute on encrypted data (FHE).',
-        fr: 'Un maillage pair-à-pair à but non lucratif, où les nœuds calculent sur des données chiffrées (FHE).'
+        en: 'A peer-to-peer mesh where nodes compute on encrypted data (FHE).',
+        fr: 'Un maillage pair-à-pair où les nœuds calculent sur des données chiffrées (FHE).'
       },
       problem: {
         en: 'Sharing computation across machines usually means trusting each machine with your data in clear.',
