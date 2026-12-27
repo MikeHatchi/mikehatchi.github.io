@@ -10,8 +10,8 @@ window.TRAVIS_DATA = {
       fr: 'Ingénieur R&D - ML/DL, systèmes distribués, calcul confidentiel (FHE)'
     },
     bio: {
-      en: 'Michael is an R&D engineer in ML/DL, distributed systems and confidential computing (FHE). From 2020 to 2025 he ran VRONA, his own company, building machine learning models and decentralized apps in clear or encrypted contexts. Today he builds ØMYSTIK, an open-source FHE peer-to-peer mesh in Rust.',
-      fr: 'Michael est ingénieur R&D en ML/DL, systèmes distribués et calcul confidentiel (FHE). De 2020 à 2025, il a dirigé VRONA, sa propre société, qui développait des modèles de machine learning et des applications décentralisées, en clair ou chiffrées. Il construit aujourd\'hui ØMYSTIK, un maillage pair-à-pair FHE open source écrit en Rust.'
+      en: 'Michael is an R&D engineer in ML/DL, distributed systems and confidential computing (FHE). From 2020 to 2025 he ran VRONA, his own company, building machine learning models and decentralized apps in clear or encrypted contexts. Today he builds ØMYSTIK, an FHE peer-to-peer mesh in Rust.',
+      fr: 'Michael est ingénieur R&D en ML/DL, systèmes distribués et calcul confidentiel (FHE). De 2020 à 2025, il a dirigé VRONA, sa propre société, qui développait des modèles de machine learning et des applications décentralisées, en clair ou chiffrées. Il construit aujourd\'hui ØMYSTIK, un maillage pair-à-pair FHE écrit en Rust.'
     },
     looking: {
       en: 'He is looking for a role as an R&D engineer in ML/DL, distributed systems and confidential computing.',
@@ -55,8 +55,8 @@ window.TRAVIS_DATA = {
       pillars: ['ML', 'Distributed', 'Confidential'],
       stack: ['Rust', 'FHE', 'P2P', 'Threshold KMS'],
       pitch: {
-        en: 'An open-source, non-profit peer-to-peer mesh where nodes compute on encrypted data (FHE).',
-        fr: 'Un maillage pair-à-pair open source et à but non lucratif, où les nœuds calculent sur des données chiffrées (FHE).'
+        en: 'A non-profit peer-to-peer mesh where nodes compute on encrypted data (FHE).',
+        fr: 'Un maillage pair-à-pair à but non lucratif, où les nœuds calculent sur des données chiffrées (FHE).'
       },
       problem: {
         en: 'Sharing computation across machines usually means trusting each machine with your data in clear.',
