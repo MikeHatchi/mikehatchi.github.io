@@ -2,7 +2,7 @@
 window.TRAVIS_I18N = {
   en: {
     // The menu "::" (Mike, 2026-10-19)
-    ghOmystik: 'Open source (2025 → now)', ghVrona: 'Projects 2019–2025: FHE.Chess, FHE.IRM, BOT88…', ghMike: 'Training and first projects',
+    ghVrona: 'Projects 2019–2025: FHE.Chess, FHE.IRM, BOT88…', ghMike: 'Training and first projects',
     menuLabel: 'Menu', projectsMenu: 'PROJECTS', newChat: 'New chat', backToChat: 'Back to the chat', featuredButton: 'Discover ØMYSTIK',
     skip: 'Skip to the conversation',
     email: 'EMAIL',
@@ -58,7 +58,7 @@ window.TRAVIS_I18N = {
     }
   },
   fr: {
-    ghOmystik: 'Open source (2025 → aujourd\'hui)', ghVrona: 'Projets 2019–2025 : FHE.Chess, FHE.IRM, BOT88…', ghMike: 'Formation et premiers projets',
+    ghVrona: 'Projets 2019–2025 : FHE.Chess, FHE.IRM, BOT88…', ghMike: 'Formation et premiers projets',
     menuLabel: 'Menu', projectsMenu: 'PROJETS', newChat: 'Nouveau chat', backToChat: 'Retour au chat', featuredButton: 'Découvrir ØMYSTIK',
     skip: 'Aller à la conversation',
     email: 'E-MAIL',

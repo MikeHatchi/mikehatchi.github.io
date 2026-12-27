@@ -20,15 +20,13 @@ window.TRAVIS_CONFIG = {
 
   // News: generated file first (GitHub Action, later), then live GitHub commits.
   newsFile: 'data/news.json',
-  newsRepos: ['omystik/omystik', 'omystik/kms'],
+  // (none live while ØMYSTIK's repositories are private, 2026-12-27)
+  newsRepos: [],
   newsCount: 3,
 
   // Repos Travis can read live when asked "what's new in …".
   // key = how visitors may name it, value = owner/repo on GitHub.
   liveRepos: {
-    'omystik': 'omystik/omystik',
-    'ømystik': 'omystik/omystik',
-    'kms': 'omystik/kms',
     'fhe.chess': 'vrona/FHE.Chess',
     'fhe chess': 'vrona/FHE.Chess',
     'bot88': 'vrona/BOT88',

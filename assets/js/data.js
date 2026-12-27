@@ -75,8 +75,7 @@ window.TRAVIS_DATA = {
         fr: 'Réunit FHE.IRM (calcul chiffré + KMS), MYSTIK>p2p (stockage chiffré) et FHE.Chess (deep learning sous FHE).'
       },
       links: [
-        { label: 'omystik.org', url: 'https://omystik.org' },
-        { label: 'Lineage', url: 'https://omystik.org/docs/lineage/' }
+        { label: 'omystik.org', url: 'https://omystik.org' }
       ],
       media: [
         { type: 'vimeo', id: '1235167920', caption: { en: 'OSATCON demo, 2026 (in French)', fr: 'Démo OSATCON, 2026 (en français)' } },
@@ -112,8 +111,7 @@ window.TRAVIS_DATA = {
       },
       links: [
         { label: 'GitHub front', url: 'https://github.com/vrona/IRM.xyz' },
-        { label: 'GitHub back-end', url: 'https://github.com/vrona/FHEVMINT' },
-        { label: 'Lineage', url: 'https://omystik.org/docs/lineage/' }
+        { label: 'GitHub back-end', url: 'https://github.com/vrona/FHEVMINT' }
       ],
       media: [
         { type: 'image', src: 'assets/img/FHE.IRM_principle.png', caption: { en: 'The principle: intelligence sources (SigInt, GeoInt, HumInt) feed encrypted mission NFTs shared between HQ, officers and field operators', fr: 'Le principe : les sources de renseignement (SigInt, GeoInt, HumInt) alimentent des NFT de mission chiffrés, partagés entre le QG, les officiers et les opérateurs sur le terrain' } },
@@ -168,9 +166,9 @@ window.TRAVIS_DATA = {
       },
       problem: { en: 'Store data across peers without any peer being able to read it.', fr: 'Stocker des données chez des pairs sans qu\'aucun ne puisse les lire.' },
       approach: { en: 'Encrypted storage distributed over a peer-to-peer network.', fr: 'Un stockage chiffré réparti sur un réseau pair-à-pair.' },
-      result: { en: 'Public, as part of the ØMYSTIK repository.', fr: 'Public, au sein du dépôt ØMYSTIK.' },
+      result: { en: 'Public on GitHub, and now part of ØMYSTIK.', fr: 'Public sur GitHub, et désormais intégré à ØMYSTIK.' },
       lineage: { en: 'Implemented as Mesh A in ØMYSTIK.', fr: 'Implémenté comme Mesh A dans ØMYSTIK.' },
-      links: [{ label: 'GitHub', url: 'https://github.com/vrona/mystik_p2p' }, { label: 'ØMYSTIK on GitHub', url: 'https://omystik.org' }],
+      links: [{ label: 'GitHub', url: 'https://github.com/vrona/mystik_p2p' }, { label: 'omystik.org', url: 'https://omystik.org' }],
       media: [
         { type: 'vimeo', id: '1236501249', caption: { en: 'MYSTIK>p2p, March 2025', fr: 'MYSTIK>p2p, mars 2025' } }
       ],

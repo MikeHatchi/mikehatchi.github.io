@@ -516,7 +516,8 @@
     const list = $('#news-list');
     if (!state.news.length) { list.replaceChildren(el('li', { class: 'news-empty', text: UI().newsEmpty })); return; }
     list.replaceChildren(...state.news.map((n) => el('li', {}, [
-      el('a', { class: 'news-item', href: n.url || '#', target: '_blank', rel: 'noopener' }, [
+      // no link when the commit's repository is private (no url in news.json)
+      el(n.url ? 'a' : 'div', { class: 'news-item', ...(n.url ? { href: n.url, target: '_blank', rel: 'noopener' } : {}) }, [
         el('span', { class: 'repo', text: n.repoLabel }),
         el('span', { class: 'text', text: newsText(n) }),
         el('span', { class: 'when', text: Travis.relTime(n.date, state.lang) })
